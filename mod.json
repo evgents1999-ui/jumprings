@@ -1,0 +1,15 @@
+{
+	"geode": "v5.0.0",
+	"version": "v1.0.0",
+	"id": "evgents1999.jumprings",
+	"name": "Jump Rings",
+	"developer": "evgents1999",
+	"description": "Expanding ring effects around the cube every time it jumps.",
+	"gd": {
+		"android": "2.2081",
+		"win": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"tags": ["gameplay", "enhancement"]
+}
